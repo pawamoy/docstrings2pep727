@@ -29,7 +29,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "libcst>=1.0.1",
+    "libcst>=1.9.0",
     "griffe>=2.0",
     "typing-extensions>=4.8",
 ]
