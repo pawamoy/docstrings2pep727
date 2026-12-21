@@ -1,0 +1,11 @@
+# docstrings2pep727
+
+> Move documentation from docstrings to PEP 727 type annotations.
+
+## Usage
+
+- [Overview](<https://pawamoy.github.io/docstrings2pep727/0.3.1/index.md>)
+
+## API
+
+- [API reference](<https://pawamoy.github.io/docstrings2pep727/0.3.1/reference/api/index.md>)
