@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [0.3.1](https://github.com/pawamoy/docstrings2pep727/releases/tag/0.3.1) - 2026-12-21
+
+<small>[Compare with 0.3.0](https://github.com/pawamoy/docstrings2pep727/compare/0.3.0...0.3.1)</small>
+
+### Build
+
+- Increase minimum version of typing-extensions ([37d8598](https://github.com/pawamoy/docstrings2pep727/commit/37d85986aed070891300b7cc0a9d22490fb4e8ef) by Timothée Mazzucotelli).
+- Increase minimum version of libcst ([d953d91](https://github.com/pawamoy/docstrings2pep727/commit/d953d91d3901733e707011eef9e03c39f1a5446e) by Timothée Mazzucotelli).
+
 ## [0.3.0](https://github.com/pawamoy/docstrings2pep727/releases/tag/0.3.0) - 2026-10-06
 
 <small>[Compare with 0.2.0](https://github.com/pawamoy/docstrings2pep727/compare/0.2.0...0.3.0)</small>
